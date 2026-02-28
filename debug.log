@@ -1,0 +1,138 @@
+2026-02-25T18:46:24.924Z [console][error] Uncaught Error: Event handlers cannot be passed to Client Component props.
+  <input data-orchids-id=... data-orchids-name=... defaultValue=... className=... onChange={function onChange} readOnly=...>
+                                                                                           ^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+2026-02-25T18:49:00.515Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T18:45:52.889Z [console][warn] [Fast Refresh] done in 686ms
+2026-02-25T18:46:00.431Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:46:01.694Z [console][warn] [Fast Refresh] done in 1371ms
+2026-02-25T18:46:01.799Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:46:01.972Z [console][warn] [Fast Refresh] done in 277ms
+2026-02-25T18:46:04.840Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3001/admin
+2026-02-25T18:46:18.625Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:46:18.664Z [console][warn] [Fast Refresh] done in 148ms
+2026-02-25T18:46:24.423Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-25T18:46:24.918Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3001/admin?tab=pricing
+2026-02-25T18:46:24.924Z [console][error] Uncaught Error: Event handlers cannot be passed to Client Component props.
+  <input data-orchids-id=... data-orchids-name=... defaultValue=... className=... onChange={function onChange} readOnly=...>
+                                                                                           ^^^^^^^^^^^^^^^^^^^
+If you need interactivity, consider converting part of this to a Client Component.
+2026-02-25T18:48:59.898Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:49:00.515Z [console][error] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T18:49:00.537Z [console][warn] [Fast Refresh] done in 723ms
+2026-02-25T18:49:20.378Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:49:21.442Z [console][warn] [Fast Refresh] done in 1097ms
+2026-02-25T18:49:54.608Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:49:55.242Z [console][warn] [Fast Refresh] done in 710ms
+2026-02-25T18:50:07.458Z [console][warn] [Fast Refresh] rebuilding
+2026-02-25T18:50:07.812Z [console][warn] [Fast Refresh] done in 459ms
+2026-02-25T18:46:24.918Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3001/admin?tab=pricing
+2026-02-25T18:48:59.898Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T18:49:00.514Z [console][warn] [Fast Refresh] performing full reload because your application had an unrecoverable error
+2026-02-25T18:49:00.537Z [console][log] [Fast Refresh] done in 723ms
+2026-02-25T18:49:20.378Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T18:49:21.442Z [console][log] [Fast Refresh] done in 1097ms
+2026-02-25T18:49:54.608Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T18:49:55.242Z [console][log] [Fast Refresh] done in 710ms
+2026-02-25T18:50:07.469Z [console][log] [Fast Refresh] rebuilding
+2026-02-25T18:50:07.823Z [console][log] [Fast Refresh] done in 459ms
+2026-02-25T18:46:25.181Z [network][POST 200] /__nextjs_original-stack-frames
+  request: {"frames":[{"file":"<anonymous>","line1":1,"column1":18,"methodName":"stringify","arguments":[]},{"file":"file://C:/Users/XERXES/orchids-projects/gold-kangaroo/.next/static/chunks/b96ab_next_dist_compiled_e459baf6._.js","line1":4293,"column1":48,"methodName":"resolveErrorDev","arguments":[]},{"file":"file://C:/Users/XERXES/orchids-projects/gold-kangaroo/.next/static/chunks/b96ab_next_dist_compiled_e459baf6._.js","line1":4541,"column1":29,"methodName":"processFullStringRow","arguments":[]},{"file":"file://C:/Users/XERXES/orchids-projects/gold-kangaroo/.next/static/chunks/b96ab_next_dist_compiled_e459baf6._.js","line1":4500,"column1":9,"methodName":"processFullBinaryRow","arguments":[]},{"file":"file://C:/Users/XERXES/orchids-projects/gold-kangaroo/.next/static/chunks/b96ab_next_dist_compiled_e459baf6._.js","line1":4609,"column1":98,"methodName":"processBinaryChunk","arguments":[]},{"file":"file://C:/Users/XERXES/orchids-projects/gold-kangaroo/.next/static/chunks/b96ab_next_dist_compiled_e459baf6._.js","line1":4775,"column1":25,"methodName":"progress","arguments":[]},{"file":"about://React/Server/C:%5CUsers%5CXERXES%5Corchids-projects%5Cgold-kangaroo%5C.next%5Cserver%5Cchunks%5Cssr%5C%5Broot-of-the-server%5D__a00a6281._.js?98","line1":1750,"column1":335,"methodName":"<anonymous>","arguments":[]},{"file":"<anonymous>","line1":1,"column1":18,"methodName":"Array.map","arguments":[]},{"file":"about://React/Server/C:%5CUsers%5CXERXES%5Corchids-projects%5Cgold-kangaroo%5C.next%5Cserver%5Cchunks%5Cssr%5C%5Broot-of-the-server%5D__a00a6281._.js?87","line1":1657,"column1":52,"methodName":"AdminPage","arguments":[]}],"isServer":false,"isEdgeServer":false,"isAppDirectory":true}
+  response: [{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"<anonymous>","line1":1,"column1":18,"ignored":false,"methodName":"stringify"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"node_modules/next/dist/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-client.browser.development.js","line1":2368,"column1":46,"ignored":true,"methodName":"resolveErrorDev"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"node_modules/next/dist/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-client.browser.development.js","line1":2854,"column1":23,"ignored":true,"methodName":"processFullStringRow"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"node_modules/next/dist/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-client.browser.development.js","line1":2797,"column1":7,"ignored":true,"methodName":"processFullBinaryRow"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"node_modules/next/dist/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-client.browser.development.js","line1":3000,"column1":15,"ignored":true,"methodName":"processBinaryChunk"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"node_modules/next/dist/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-client.browser.development.js","line1":3264,"column1":13,"ignored":true,"methodName":"progress"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"","line1":352,"column1":19,"ignored":false,"methodName":"<anonymous>"},"originalCodeFrame":null}},{"status":"fulfilled","value":{"originalStackFrame":{"arguments":[],"file":"<anonymous>","line1":1,"column1":18,"ignored":false,"methodName":"Array.map"},... [truncated]
+2026-02-26T07:10:22.078Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-26T07:10:22.078Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-26T07:17:13.423Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-26T07:17:13.766Z [console][log] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:17:13.983Z [console][warn] [Fast Refresh] rebuilding
+2026-02-26T07:17:14.159Z [console][warn] [Fast Refresh] done in 285ms
+2026-02-26T07:17:49.196Z [console][warn] [Fast Refresh] rebuilding
+2026-02-26T07:17:57.592Z [console][warn] [Fast Refresh] done in 8523ms
+2026-02-26T07:17:13.767Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:17:13.984Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:17:14.159Z [console][log] [Fast Refresh] done in 285ms
+2026-02-26T07:17:49.197Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:17:57.593Z [console][log] [Fast Refresh] done in 8523ms
+2026-02-26T07:25:31.095Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:25:40.064Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:25:40.825Z [console][log] [Fast Refresh] done in 843ms
+2026-02-26T07:25:42.509Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:26:44.641Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:26:46.601Z [console][log] [Fast Refresh] done in 2066ms
+2026-02-26T07:26:46.708Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:26:46.800Z [console][log] [Fast Refresh] done in 199ms
+2026-02-26T07:26:46.910Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:26:47.434Z [console][log] [Fast Refresh] done in 633ms
+2026-02-26T07:25:24.717Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+17:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+26:I["[project]/orchids-projects/gold-kangaroo/node_modules/sonner/dist/index.mjs [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"Toaster"]
+28:I["[project]/orchids-projects/gold-kangaroo/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"VisualEditsMessenger"]
+32:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"OutletBoundary"]
+39:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/metadata/async-metadata.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-... [truncated]
+2026-02-26T07:25:31.088Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+17:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+26:I["[project]/orchids-projects/gold-kangaroo/node_modules/sonner/dist/index.mjs [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"Toaster"]
+28:I["[project]/orchids-projects/gold-kangaroo/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"VisualEditsMessenger"]
+32:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"OutletBoundary"]
+39:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/metadata/async-metadata.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-... [truncated]
+2026-02-26T07:25:42.505Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+17:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+26:I["[project]/orchids-projects/gold-kangaroo/node_modules/sonner/dist/index.mjs [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"Toaster"]
+28:I["[project]/orchids-projects/gold-kangaroo/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"VisualEditsMessenger"]
+32:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"OutletBoundary"]
+39:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/metadata/async-metadata.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-... [truncated]
+2026-02-26T07:25:23.058Z [console][log] [Fast Refresh] done in 868ms
+2026-02-26T07:25:24.446Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:25:24.475Z [console][log] [Fast Refresh] done in 137ms
+2026-02-26T07:25:24.729Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:25:28.710Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:25:29.338Z [console][log] [Fast Refresh] done in 672ms
+2026-02-26T07:25:30.137Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:25:30.137Z [console][log] [Fast Refresh] done in 102ms
+2026-02-26T07:25:30.443Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:25:30.897Z [console][log] [Fast Refresh] done in 559ms
+2026-02-26T07:25:31.095Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:25:40.064Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:25:40.825Z [console][log] [Fast Refresh] done in 843ms
+2026-02-26T07:25:42.509Z [console][debug] __ORCHIDS_NAVIGATE__ http://localhost:3002/
+2026-02-26T07:26:44.641Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:26:46.601Z [console][log] [Fast Refresh] done in 2066ms
+2026-02-26T07:26:46.708Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:26:46.800Z [console][log] [Fast Refresh] done in 199ms
+2026-02-26T07:26:46.910Z [console][log] [Fast Refresh] rebuilding
+2026-02-26T07:26:47.434Z [console][log] [Fast Refresh] done in 633ms
+2026-02-26T07:25:24.717Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+17:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+26:I["[project]/orchids-projects/gold-kangaroo/node_modules/sonner/dist/index.mjs [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"Toaster"]
+28:I["[project]/orchids-projects/gold-kangaroo/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"VisualEditsMessenger"]
+32:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"OutletBoundary"]
+39:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/metadata/async-metadata.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-... [truncated]
+2026-02-26T07:25:31.088Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+17:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+26:I["[project]/orchids-projects/gold-kangaroo/node_modules/sonner/dist/index.mjs [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"Toaster"]
+28:I["[project]/orchids-projects/gold-kangaroo/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"VisualEditsMessenger"]
+32:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"OutletBoundary"]
+39:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/metadata/async-metadata.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-... [truncated]
+2026-02-26T07:25:42.505Z [network][GET 200] 
+  response: 2:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/next-devtools/userspace/app/segment-explorer-node.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"SegmentViewNode"]
+4:"$Sreact.fragment"
+15:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/layout-router.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+17:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/render-from-template-context.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"default"]
+26:I["[project]/orchids-projects/gold-kangaroo/node_modules/sonner/dist/index.mjs [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"Toaster"]
+28:I["[project]/orchids-projects/gold-kangaroo/node_modules/orchids-visual-edits/dist/index.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_49a9a167._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_layout_tsx_132b1a4f._.js"],"VisualEditsMessenger"]
+32:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/lib/framework/boundary-components.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-kangaroo_src_app_favicon_ico_mjs_5d7b3e20._.js"],"OutletBoundary"]
+39:I["[project]/orchids-projects/gold-kangaroo/node_modules/next/dist/client/components/metadata/async-metadata.js [app-client] (ecmascript)",["/_next/static/chunks/b96ab_next_dist_9aa54424._.js","/_next/static/chunks/orchids-projects_gold-... [truncated]
